@@ -14,21 +14,32 @@
         "laravel/framework": "^10.0|^11.0|^12.0",
         "lorisleiva/laravel-actions": "^2.4",
         "graham-campbell/github": "^13.0"
-      },
-
-  "autoload": {
-    "psr-4": {
-      "Scrippy\\": "src"
-    }
     },
-  "extra": {
-    "laravel": {
-        "providers": [
-          "Scrippy\\ScrippyServiceProvider"
-        ],
-        "aliases": {
-          "Scrippy": "Scrippy\\Facades\\Scrippy"
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "Scrippy\\": "src"
         }
-      }
-  }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Scrippy\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Scrippy\\ScrippyServiceProvider"
+            ],
+            "aliases": {
+                "Scrippy": "Scrippy\\Facades\\Scrippy"
+            }
+        }
+    }
 }
