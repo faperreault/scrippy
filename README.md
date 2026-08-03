@@ -23,6 +23,9 @@ Scrippy is a Laravel package that helps you manage one-off scripts across multip
 * ⚡ Async Execution: Run time-consuming scripts asynchronously via Laravel Queues
 
 ## Installation
+
+This major version requires PHP 8.3 or later and Laravel 13.
+
 ```
 composer require phadaphunk/scrippy
 ```
@@ -99,4 +102,3 @@ If your script performs long-running tasks, you can easily make it run asynchron
 1.  Set the `$executionType` property to `ExecutionTypeEnum::ASYNC`.
 
 Scrippy will automatically dispatch the script to the queue instead of running it synchronously during the migration/command execution.
-
