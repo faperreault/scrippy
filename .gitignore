@@ -12,3 +12,4 @@ bootstrap/cache/*
 /storage/pail
 /auth.json
 composer.lock
+.phpunit.cache/
