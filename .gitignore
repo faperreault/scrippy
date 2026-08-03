@@ -13,3 +13,4 @@ bootstrap/cache/*
 /auth.json
 composer.lock
 .worktrees/
+.phpunit.cache/
