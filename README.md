@@ -1,3 +1,5 @@
+
+
 <img src="https://github.com/user-attachments/assets/689beb98-7175-4d30-8235-d89c629c0496" width="250" height="250">
 
 
@@ -54,7 +56,7 @@ php artisan migrate
 Just create your scripts and let Scrippy do the work
 
 ```
-php artisan make:scrippy
+php artisan make:scrippy MyFirstScrippyScript
 ```
 
 This will create a new script file in `app/Scripts` (or your configured path). 
